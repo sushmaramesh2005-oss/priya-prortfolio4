@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Priyanka</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6C63FF',
+                        secondary: '#0f172a',
+                        accent: '#00D9FF',
+                        light: '#e2e8f0',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #e2e8f0; overflow-x: hidden; }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #6C63FF, #00D9FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.2;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+            padding-bottom: 3rem;
+            border-left: 2px solid rgba(108, 99, 255, 0.3);
+        }
+        .timeline-item:last-child {
+            padding-bottom: 0;
+            border-left: 2px solid transparent;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -0.6rem;
+            top: 0;
+            width: 1.2rem;
+            height: 1.2rem;
+            border-radius: 50%;
+            background: #0f172a;
+            border: 3px solid #00D9FF;
+            box-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+        }
+        .timeline-card {
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .timeline-card:hover {
+            transform: translateX(10px);
+            border-color: rgba(108, 99, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans flex flex-col min-h-screen">
+
+    <div class="blob bg-primary w-96 h-96 rounded-full top-[10%] right-[-10%]"></div>
+    <div class="blob bg-accent w-96 h-96 rounded-full bottom-[10%] left-[-10%]"></div>
+
+    <!-- Navbar -->
+    <nav class="glass-nav fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold gradient-text tracking-wide">Priyanka.</a>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="projects.html" class="hover:text-accent transition-colors">Projects</a>
+                <a href="education.html" class="text-accent transition-colors">Education</a>
+                <a href="contact.html" class="px-5 py-2 bg-gradient-to-r from-primary to-accent text-white rounded-full font-semibold hover:shadow-lg hover:shadow-primary/30 transition-all">Contact</a>
+            </div>
+            <button class="md:hidden text-2xl focus:outline-none" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="md:hidden hidden bg-[#0f172a] absolute w-full border-b border-gray-800" id="mobile-menu">
+            <div class="flex flex-col px-6 py-4 space-y-4">
+                <a href="index.html" class="hover:text-accent">Home</a>
+                <a href="about.html" class="hover:text-accent">About</a>
+                <a href="projects.html" class="hover:text-accent">Projects</a>
+                <a href="education.html" class="text-accent">Education</a>
+                <a href="contact.html" class="text-accent font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Education Section -->
+    <main class="flex-grow pt-32 pb-20 px-6 relative">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-bold gradient-text inline-block mb-4">Education Background</h1>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="ml-4 md:ml-10">
+                
+                <!-- Education Item 1 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-1">Bachelor's Degree</h3>
+                                <p class="text-primary font-medium text-lg">University Name</p>
+                            </div>
+                            <span class="inline-block mt-2 md:mt-0 px-4 py-1 rounded-full bg-slate-800 text-accent font-medium text-sm border border-slate-700">
+                                2022 - 2026
+                            </span>
+                        </div>
+                        <p class="text-gray-400">Pursuing a comprehensive degree program focused on modern technologies, problem-solving, and professional development.</p>
+                    </div>
+                </div>
+
+                <!-- Education Item 2 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-1">Pre-University Education</h3>
+                                <p class="text-primary font-medium text-lg">College Name</p>
+                            </div>
+                            <span class="inline-block mt-2 md:mt-0 px-4 py-1 rounded-full bg-slate-800 text-accent font-medium text-sm border border-slate-700">
+                                2020 - 2022
+                            </span>
+                        </div>
+                        <p class="text-gray-400">Completed foundational studies with excellent academic performance, preparing for advanced higher education.</p>
+                    </div>
+                </div>
+
+                <!-- Education Item 3 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-1">High School</h3>
+                                <p class="text-primary font-medium text-lg">School Name</p>
+                            </div>
+                            <span class="inline-block mt-2 md:mt-0 px-4 py-1 rounded-full bg-slate-800 text-accent font-medium text-sm border border-slate-700">
+                                2020
+                            </span>
+                        </div>
+                        <p class="text-gray-400">Achieved top grades with a strong focus on mathematics and sciences.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 bg-[#0f172a]/50 py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2026 Priyanka. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
